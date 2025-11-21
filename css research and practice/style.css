@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  line-height: 2.7;
+}
+ 
+h2 {
+  margin-top: 35px;
+}
+ 
+.example-box-sizing div {
+  width: 190px;
+  padding: 20px;
+  border: 4px solid #ac8989;
+  margin: 10px;
+  display: inline-block;
+}
+ 
+.content-box {
+  box-sizing: content-box;
+  background: #c3acab;
+}
+ 
+.border-box {
+  box-sizing: border-box;
+  background: #818895;
+}
+ 
+ 
+.example-overflow {
+  width: 159px;
+  height: 80px;
+  border: 2px solid black;
+  margin: 7px 0;
+  padding: 3px;
+}
+ 
+.visible {
+  overflow: visible;
+  background: #4d2c2c;
+}
+ 
+.hidden {
+  overflow: hidden;
+  background: #a593ba;
+}
+ 
+.scroll {
+  overflow: scroll;
+  background: #1b3f6f;
+}
+ 
+.auto {
+  overflow: auto;
+  background: #edc147;
+}
+ 
+ 
+.text-clip,
+.text-ellipsis {
+  width: 210px;
+  white-space: nowrap;
+  overflow: hidden;
+  border: 1px solid #1c1c1c;
+  margin: 8px 0;
+  padding: 6px;
+}
+ 
+.text-clip {
+  text-overflow: clip;
+  background: #f9f6f1;
+}
+ 
+.text-ellipsis {
+  text-overflow: ellipsis;
+  background: #df8ab2;
+}
+ 
+ 
+.position-container {
+  position: relative;
+  height: 205px;
+  border: 3px dashed #999;
+  margin-top: 5px;
+}
+ 
+.box {
+  width: 90px;
+  height: 50px;
+  padding: 5px;
+  color: rgba(255, 255, 255, 0.54);
+  font-size: 11px;
+}
+ 
+.static {
+  position: static;
+  background: #745d5d;
+}
+ 
+.relative {
+  position: relative;
+  top: 10px;
+  left: 10px;
+  background: #007bff;
+}
+ 
+.absolute {
+  position: absolute;
+  top: 15px;
+  left: 130px;
+  background: #358548;
+}
+ 
+.fixed {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #ce888f;
+}
+ 
+.sticky {
+  position: sticky;
+  top: 0;
+  background: #9c551b;
+}
+ 
+ 
+.z-container {
+  position: relative;
+  width: 260px;
+  height: 200px;
+  margin-top: 15px;
+  border: 2px dotted #777;
+}
+ 
+.z-box {
+  position: absolute;
+  width: 122px;
+  height: 55px;
+  padding: 10px;
+  color: white;
+}
+ 
+.box1 {
+  background: rgba(237, 8, 8, 0.7);
+  top: 15px;
+  left: 15px;
+  z-index: 1;
+}
+ 
+.box2 {
+  background: rgba(14, 14, 240, 0.7);
+  top: 50px;
+  left: 50px;
+  z-index: 5;
+}
+ 
+.box3 {
+  background: rgba(36, 236, 36, 0.7);
+  top: 70px;
+  left: 70px;
+  z-index: 10;
+}

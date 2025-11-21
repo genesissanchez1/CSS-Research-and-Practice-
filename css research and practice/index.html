@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<head>
+<tittle>CSS Research</tittle>
+<link rel="stylesheet" href="style.css"/>
+</head>
+ 
+<h1>Research project</h1>
+<p>This page shows different CSS properties & some examples.</p>
+ 
+<section id="box-sizing">
+  <h2>Box-sizing</h2>
+  <p>
+    The box-sizing property tells the browser how to calculate the total size of
+    a box: using only the content, or including padding and border.
+  </p>
+
+  <div class="example-box-sizing">
+    <div class="content-box-example">This uses content box</div>
+    <div class="border-box-example">This uses border box</div>
+  </div>
+</section>
+ 
+ 
+<section id="overflow">
+<h2>overflow</h2>
+<p>The overflow controls what happens when the text inside the box is too big for the container</p>
+
+<div class="example-overflow visible">
+  visible overflow example: the extra text is allowed to extend outside the box...
+</div>
+
+<div class="example-overflow hidden">
+  hidden overflow example: any content that doesnt fit inside the box gets cut off and isn’t shown...
+</div>
+
+<div class="example-overflow scroll">
+  scroll overflow example: a scrollbar appears so you can move through the overflowing content...
+</div>
+
+<div class="example-overflow auto">
+  auto overflow example: scrollbars show up only if the content is larger than the container...
+</div>
+ 
+<section id="text-overflow">
+<h2>Text-Overflow</h2>
+<p>The text-overflow handles a text that doesnt fit. 
+<ul>Common values</ul>
+<ul>Clip</ul>
+<ul>ellipsis</ul>
+</p>
+
+<div class="text-clip">This is an example of text-overflow: clip when the text is too long.</div>
+<div class="text-ellipsis">This is an example of text-overflow: ellipsis when the text is too long.</div>
+</section>
+
+<div class="position-container">
+  <div class="box absolute">Absolute</div>
+  <div class="box fixed">Fixed</div>
+  <div class="box static">Static</div>
+  <div class="box sticky">Sticky</div>
+  <div class="box relative">Relative</div>
+</div>
+
+<section id="position">
+  <h2>Position</h2>
+  <p>
+    The position controls how a element is placed.
+    Types: Sticky, Static, Relative, Fixed & Absolute 
+  </p>
+</section>
+
+<section id="z-index">
+<h2>X-index</h2>
+<p>The z-index controls which element appear in front or behind when they overlap.</p>
+<div class="z-container">
+<div class="z-box box1">Box 1(z-index 1)</div>
+<div class="z-box box2">Box 2(z-index 5)</div>
+<div class="z-box box3">Box 3(z-index 10)</div>
+</div>
+</section>
